@@ -1,0 +1,16 @@
+{
+  "storeName": "نام فروشگاه",
+  "description": "توضیح کوتاه درباره فروشگاه",
+  "heroEyebrow": "فروشگاه آنلاین",
+  "heroTitle": "به فروشگاه ما خوش آمدید",
+  "heroDescription": "محصولات ما را مشاهده و انتخاب کنید.",
+  "telegramUsername": "",
+  "currency": "تومان",
+  "logo": "",
+  "banner": "",
+  "backgroundColor": "#f6f7f8",
+  "surfaceColor": "#ffffff",
+  "textColor": "#20262c",
+  "primaryColor": "#263746",
+  "accentColor": "#d6a85f"
+}
